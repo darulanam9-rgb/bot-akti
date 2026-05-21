@@ -1,0 +1,16 @@
+
+"foto_organisasi":[
+  {"nama": "Edy Susilo Darmawan", "jabatan": "Direktur", "file": "edy_susilo.jpg"},
+  {"nama": "Rohmad Basuki", "jabatan": "Wakil Direktur I", "file": "rohmad_basuki.jpg"},
+  {"nama": "Arif Indrianto", "jabatan": "Wakil Direktur II", "file": "arif_indrianto.jpg"},
+  {"nama": "Kurniansyah", "jabatan": "Ketua Prodi TPMO", "file": "kurniansyah.jpg"},
+  {"nama": "M. Juliarto", "jabatan": "Ketua Prodi TOPKR4", "file": "m_juliarto.jpg"},
+  {"nama": "Hessa", "jabatan": "Ketua Senat", "file": "hessa.jpg"},
+  {"nama": "Yani Koerniawan", "jabatan": "Dosen TOPKR4", "file": "yani_koerniawan.jpg"},
+  {"nama": "Wingky Kurniawan", "jabatan": "Dosen TOPKR4", "file": "wingky_kurniawan.jpg"},
+  {"nama": "Suryawhan Arifandi", "jabatan": "Dosen TOPKR4", "file": "suryawhan_arifandi.jpg"},
+  {"nama": "Mutiara Dian Sari", "jabatan": "Dosen TPMO", "file": "mutiara_dian_sari.jpg"},
+  {"nama": "Raynaldhi Yudha", "jabatan": "Dosen TPMO", "file": "raynaldhi_yudha.jpg"}
+]
+);
+};

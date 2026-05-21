@@ -1,0 +1,101 @@
+{
+  "sejarah": {
+    "deskripsi": "Akademi Komunitas Toyota Indonesia (AKTI) didirikan untuk memenuhi kebutuhan tenaga kerja yang mempunyai kompetensi yang dibutuhkan dunia industri khususnya industri otomotif. AKTI dirancang agar bisa menghasilkan lulusan yang siap kerja di industri manufaktur otomotif.",
+    "tujuan": [
+      "Pemerataan akses pendidikan untuk membantu mengurangi kesenjangan kualitas pendidikan antar daerah di Indonesia. AKTI mencari calon mahasiswa dari 12 Provinsi di Pulau Jawa dan luar Pulau Jawa.",
+      "Menjadi model pendidikan vokasi untuk industri manufaktur otomotif.",
+      "Semua lulusan AKTI wajib mengikuti uji kompetensi berbasis SKKNI sehingga mendapat pengakuan dari BNSP melalui sertifikasi Nasional."
+    ],
+    "fakta": {
+      "mahasiswa": 94,
+      "alumni": 257,
+      "luas_kampus": "10.000 m2",
+      "luas_asrama": "3.000 m2",
+      "program_studi": 2
+    }
+  },
+  "visi_misi": {
+    "visi": "Menjadi perguruan tinggi vokasi yang unggul pada tahun 2040 dalam proses manufaktur untuk menghasilkan lulusan yang Tanggap (perceptive), Tangkas (agile), dan Tangguh (perseverance).",
+    "misi": [
+      "Menyelenggarakan pendidikan yang unggul pada proses manufaktur untuk menghasilkan lulusan yang tanggap, tangkas dan tangguh serta relevan terhadap perkembangan industri.",
+      "Melaksanakan penelitian yang berorientasi pada peningkatan produktivitas proses industri manufaktur.",
+      "Menyelenggarakan pengabdian kepada masyarakat, khususnya pada bidang industri manufaktur.",
+      "Menyelenggarakan kerjasama kemitraan yang mendukung pada ketercapaian Tri Dharma perguruan tinggi."
+    ]
+  },
+  "keunggulan": [
+    "Lulusan mendapatkan Sertifikat Kompetensi dari BNSP (Badan Nasional Sertifikasi Profesi).",
+    "Kurikulum dibuat adaptif mengikuti perkembangan teknologi termasuk Revolusi Industri 4.0.",
+    "Link and match langsung dengan dunia industri khususnya industri otomotif Toyota.",
+    "Fasilitas kampus dan asrama yang sangat baik untuk mendukung proses belajar mengajar.",
+    "Mahasiswa direkrut dari 12 Provinsi di seluruh Indonesia.",
+    "Kerjasama dengan kampus dalam dan luar negeri seperti UGM, ATMI, dan lainnya.",
+    "Alumni mampu berprestasi sebagai expert di digitalisasi dan memberikan daya saing proses manufaktur."
+  ],
+  "inovasi": [
+    "Penerapan kurikulum Industry 4.0 untuk memenuhi kebutuhan industri masa depan.",
+    "Program Teaching Factory sebagai wadah praktik nyata berbasis industri.",
+    "Program Short Course (Basic, Advance, Industry 4.0) untuk pelatihan profesional.",
+    "Program Sertifikasi resmi dari BNSP dan LSP.",
+    "Pengembangan kurikulum bersama industri dan hibah alat peraga untuk SMK.",
+    "E-Library digital untuk mendukung pembelajaran mahasiswa.",
+    "Kerjasama dengan TUV, ATMI, Stechoq, YPTI, UGM, UBP, dan Poltek Astra."
+  ],
+  "program_studi": [
+    {
+      "nama": "TPMO",
+      "kepanjangan": "Teknik Pemeliharaan Mesin Otomasi",
+      "jenjang": "D1",
+      "kaprodi": "Kurniansyah"
+    },
+    {
+      "nama": "TOPKR4",
+      "kepanjangan": "Tata Operasi Perakitan Kendaraan Roda 4",
+      "jenjang": "D2",
+      "kaprodi": "M. Juliarto"
+    }
+  ],
+  "kontak": {
+    "alamat": "Jl. Trans Heksa No.01 Desa Margamulya, Kec. Telukjambe Barat, Kab. Karawang, Jawa Barat 41361",
+    "telepon": "(0276) 644 480",
+    "email": "tia.admin@toyota.co.id",
+    "website": "www.akti.ac.id"
+  },
+  "pimpinan": [
+    {"jabatan": "Direktur", "nama": "Edy Susilo Darmawan"},
+    {"jabatan": "Wakil Direktur I", "nama": "Rohmad Basuki"},
+    {"jabatan": "Wakil Direktur II", "nama": "Arif Indrianto"}
+  ],
+  "manajemen": [
+    {"jabatan": "Ketua Program Studi TPMO", "nama": "Kurniansyah"},
+    {"jabatan": "Ketua Program Studi TOPKR4", "nama": "M. Juliarto"},
+    {"jabatan": "Kepala Unit BAAK", "nama": "Suhermanto"},
+    {"jabatan": "Kepala Unit Sarana & Prasarana, IT", "nama": "Suryawhan Arifandi"},
+    {"jabatan": "Kepala Unit Penjamin Mutu", "nama": "M. Rusydi"},
+    {"jabatan": "Kepala Unit Kelembagaan, Keuangan dan SDM", "nama": "Rachmasari"}
+  ],
+  "senat": [
+    {"jabatan": "Ketua Senat", "nama": "Hessa, S.T., M.Kom"},
+    {"jabatan": "Wakil Ketua Senat", "nama": "Yani Koerniawan"}
+  ],
+  "yayasan": [
+    {"jabatan": "Ketua Yayasan", "nama": "Afien Wibhawa"},
+    {"jabatan": "Sekretaris Yayasan", "nama": "Djatmiko E.S."},
+    {"jabatan": "Bendahara Yayasan", "nama": "Warnoto"}
+  ],
+  "dosen_tpmo": [
+    {"nama": "Hertyoso Nursasongko, S.T., M.Eng.Sc", "prodi": "TPMO"},
+    {"nama": "Ir. Djatmiko E.S., M.M", "prodi": "TPMO"},
+    {"nama": "Raynaldhi Yudha, S.T., M.T.", "prodi": "TPMO"},
+    {"nama": "Mutiara Dian Sari, S.T., M.T.", "prodi": "TPMO"}
+  ],
+  "dosen_topkr4": [
+    {"nama": "Muhamad Juliarto, S.T., M.T.", "prodi": "TOPKR4"},
+    {"nama": "Yani Koerniawan, S.T., M.T.", "prodi": "TOPKR4"},
+    {"nama": "Wingky Kurniawan, S.T., M.T.", "prodi": "TOPKR4"},
+    {"nama": "Hessa, S.T., M.Kom", "prodi": "TOPKR4"},
+    {"nama": "Indrawan, S.T., M.T.", "prodi": "TOPKR4"},
+    {"nama": "Suryawhan Arifandi, S.T., M.T.", "prodi": "TOPKR4"},
+    {"nama": "Yui Hastoro, S.T., M.T.", "prodi": "TOPKR4"}
+  ]
+}
